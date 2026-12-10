@@ -167,8 +167,7 @@ Average order count (4.4–4.6) and average customer sales (about $2,400) are al
 ```
 ├── images/
 │   ├── dashboard.png                # Dashboard screenshot
-│   ├── slicer_demo.gif              # Slicer interaction (optional)
-│   └── catalog_change.png           # Category volume by month (optional)
+│   ├── slicer_demo.gif              # Slicer interaction demo
 └── README.md
 ```
 
