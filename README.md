@@ -163,9 +163,8 @@ Average order count (4.4–4.6) and average customer sales (about $2,400) are al
 ---
 
 ## Repository structure
-
+**Download the workbook:** [DataCo_Delivery_Dashboard.xlsx](../../releases/latest)
 ```
-├── DataCo_Delivery_Dashboard.xlsx   # Workbook: queries, analysis sheets, dashboard
 ├── images/
 │   ├── dashboard.png                # Dashboard screenshot
 │   ├── slicer_demo.gif              # Slicer interaction (optional)
