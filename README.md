@@ -4,8 +4,7 @@ An end-to-end business analysis of late deliveries in a global e-commerce supply
 
 ![Dashboard](images/dashboard.png)
 
-<!-- Optional: add a short GIF showing the slicers in action -->
-<!-- ![Slicer demo](images/slicer_demo.gif) -->
+![Slicer demo](images/slicer_demo.gif)
 
 ---
 
@@ -194,4 +193,4 @@ Average order count (4.4–4.6) and average customer sales (about $2,400) are al
 
 ---
 
-*Author: Zhao Ning · [GitHub](https://github.com/zana96028-dot)*
+*Author: Zhao Ningna · [GitHub](https://github.com/zana96028-dot)*
