@@ -159,7 +159,7 @@ Average order count (4.4–4.6) and average customer sales (about $2,400) are al
 - **No customer-experience data.** There are no ratings, complaints or returns, so "revenue exposed" means revenue on late orders, not revenue lost.
 - **Odd department mapping.** Some categories sit under unexpected departments (for example Cleats under Apparel), so category-level results are more reliable than department-level ones.
 - **Analysis window.** Data after Sep 2017 was excluded because of the catalog change.
-
+- **Root cause beyond the promise gap.** The data shows that delays come from promises shorter than actual delivery times, but not why fulfillment takes 2 or 4 days. Answering that would need process timestamps (picking, dispatch, carrier hand-off, transit).
 ---
 
 ## Repository structure
